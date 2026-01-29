@@ -1,0 +1,2 @@
+# preshsam
+only one God
